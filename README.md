@@ -1,4 +1,4 @@
-# Code402 Non-Custodial Financial Verification MCP
+# HCRB Verification Gateway
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Code402 Non-Custodial Financial Verification MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://hcrb.in/
+HCRB Verification Gateway provides a stateless, multi-registry pre‑disbursement verification API. It operates as a read‑only Model Context Protocol server, offering zero‑retention audit workbench capabilities for up to 2,000 rows per batch. Managed by JUANA LIMITED, the service emphasizes post‑quantum security with ML‑DSA‑87 and SHA‑384 signatures, targeting financial institutions needing non‑custodial verification of transactions and compliance data.
+
+**Areas:** Financial · Verification · Non-Custodial · Post-Quantum · API
+
+## HCRB Verification Gateway on APIs.io
+
+Everything profiled for HCRB Verification Gateway is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hcrb-in/](https://apis.io/providers/hcrb-in/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [HCRB Verification Gateway Autonomous API](https://apis.io/apis/hcrb-in/hcrb-in-autonomous-api/) — The Autonomous API from HCRB Verification Gateway, for autonomous.
+- [HCRB Verification Gateway Fx API](https://apis.io/apis/hcrb-in/hcrb-in-fx-api/) — The Fx API from HCRB Verification Gateway, for fx.
+- [HCRB Verification Gateway Modules API](https://apis.io/apis/hcrb-in/hcrb-in-modules-api/) — The Modules API from HCRB Verification Gateway, for modules.
+- [HCRB Verification Gateway Multimodal API](https://apis.io/apis/hcrb-in/hcrb-in-multimodal-api/) — The Multimodal API from HCRB Verification Gateway, for multimodal.
+- [HCRB Verification Gateway Quota API](https://apis.io/apis/hcrb-in/hcrb-in-quota-api/) — The Quota API from HCRB Verification Gateway, for quota.
+- [HCRB Verification Gateway Receipt API](https://apis.io/apis/hcrb-in/hcrb-in-receipt-api/) — The Receipt API from HCRB Verification Gateway, for receipt.
+- [HCRB Verification Gateway Tools API](https://apis.io/apis/hcrb-in/hcrb-in-tools-api/) — The Tools API from HCRB Verification Gateway, for tools.
+- [HCRB Verification Gateway Webhooks API](https://apis.io/apis/hcrb-in/hcrb-in-webhooks-api/) — The Webhooks API from HCRB Verification Gateway, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HCRB Verification Gateway Agentic Access](https://apis.io/agentic-access/hcrb-in/hcrb-in-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HCRB Verification Gateway API Rules](https://apis.io/rules/hcrb-in/hcrb-in-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HCRB Verification Gateway Authentication](https://apis.io/security/hcrb-in/hcrb-in-authentication/)
+- [HCRB Verification Gateway Domain Security](https://apis.io/security/hcrb-in/hcrb-in-domain-security/)
+- [HCRB Verification Gateway Trust Center](https://apis.io/security/hcrb-in/hcrb-in-trust-center/)
+- [HCRB Verification Gateway Vulnerability Disclosure](https://apis.io/security/hcrb-in/hcrb-in-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [HCRB Verification Gateway Plans Pricing](https://apis.io/plans/hcrb-in/hcrb-in-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://hcrb.in/)
+- [Documentation](https://hcrb.in/docs)
+- [API reference](https://hcrb.in/developers)
+- [Pricing](https://hcrb.in/plans)
+- [Security](https://hcrb.in/security)
+- [Compliance](https://hcrb.in/trust)
+- [Terms of service](https://hcrb.in/terms)
+- [Privacy policy](https://hcrb.in/privacy)
+- [Status](https://hcrb.in/status)
+
+## API Evangelist rating
+
+**Kin Score 56.2** — strong · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 55.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 41.2 |
+| Access clarity | 61.3 |
+
+**Agent readiness 50.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | self |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 35.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hcrb-in/](https://apis.io/providers/hcrb-in/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HCRB Verification Gateway: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/hcrb-in/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
